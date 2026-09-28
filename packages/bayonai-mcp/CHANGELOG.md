@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Recorded the shared two-collection OAuth persistence convention, credential
+  isolation and migration requirements, and application ownership boundary.
+
 ## 1.0.14 - 2026-09-08
 
 - Added the Bayon authorization-consent integration profile covering existing

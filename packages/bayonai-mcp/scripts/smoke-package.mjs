@@ -75,6 +75,14 @@ execFileSync(
       if (!consentProfile.includes("## Session-aware flow")) {
         throw new Error("Authorization consent integration profile is missing");
       }
+      // Shared storage decisions must reach package consumers, not just this repository.
+      const persistenceProfile = readFileSync(
+        resolve(process.cwd(), "node_modules/@bayonai/mcp/docs/oauth-persistence.md"),
+        "utf8",
+      );
+      if (!persistenceProfile.includes("## Collection layout")) {
+        throw new Error("OAuth persistence integration profile is missing");
+      }
       console.log("CJS and ESM package smoke passed");
     `,
   ],

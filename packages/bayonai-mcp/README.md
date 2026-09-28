@@ -20,6 +20,11 @@ Bayon applications should follow the published
 session reuse, canonical login, account switching, consent controls, host-app
 visual consistency, and authorization-request safety.
 
+For consistent storage, follow the
+[OAuth persistence integration profile](docs/oauth-persistence.md): durable
+clients in `mcpOAuthClients` and independently typed codes/access/refresh tokens
+in `mcpOAuthCredentials`. Applications own adoption and migration.
+
 ## Install
 
 ```sh
@@ -113,13 +118,13 @@ const listTool = {
 Keep these app-specific concerns outside `@bayonai/mcp`:
 
 - Tool/resource/prompt registries.
-- Firestore collection names and indexes.
+- Firestore adapters, collection provisioning, indexes, and migrations.
 - Firebase Auth, service-token, or admin consent flows.
 - Product-specific scopes such as `thunderlist.read` or `bounded.write`.
 - Audit logging and mutation authorization.
 
-The package documents the shared consent experience, but applications own its
-implementation and enforce consent server-side.
+The package documents the shared consent experience and collection-layout
+convention, but applications own implementation and enforce them server-side.
 
 ## Release Checks
 
