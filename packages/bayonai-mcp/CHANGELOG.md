@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.15 - 2026-09-29
 
 - Recorded the shared two-collection OAuth persistence convention, credential
   isolation and migration requirements, and application ownership boundary.

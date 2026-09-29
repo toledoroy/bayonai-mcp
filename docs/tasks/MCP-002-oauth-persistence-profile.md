@@ -43,4 +43,5 @@ adoption separately; recording the decision does not migrate existing databases.
 Package lint, all 13 unit tests, dual-module build, and packed-consumer smoke
 passed on 2026-09-29. The generated npm tarball contains
 `docs/oauth-persistence.md`; both CJS and ESM consumer checks pass. Documentation
-is recorded under Unreleased; no version bump or registry publication occurred.
+is included in the `1.0.15` package artifact. Registry publication remains a
+separate release action.
