@@ -2,7 +2,9 @@
   "extends": "./tsconfig.base.json",
   "compilerOptions": {
     "declarationDir": "dist",
-    "module": "commonjs",
+    // CJS output follows Node's package-aware resolution without deprecated node10 mode.
+    "module": "Node16",
+    "moduleResolution": "Node16",
     "outDir": "dist/cjs"
   }
 }

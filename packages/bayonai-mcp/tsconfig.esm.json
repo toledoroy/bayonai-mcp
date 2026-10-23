@@ -2,7 +2,9 @@
   "extends": "./tsconfig.base.json",
   "compilerOptions": {
     "declaration": false,
+    // Keep the explicit ESM build and resolve imports with modern bundler semantics.
     "module": "ES2022",
+    "moduleResolution": "Bundler",
     "outDir": "dist/esm"
   }
 }

@@ -4,7 +4,6 @@
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
     "lib": ["ES2022"],
-    "moduleResolution": "node",
     "rootDir": "src",
     "skipLibCheck": true,
     "sourceMap": true,
