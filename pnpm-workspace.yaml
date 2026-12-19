@@ -3,5 +3,5 @@ packages:
 
 # Security floors for transitive build/test tools; these preserve MCP contracts.
 overrides:
-  source-map-js: 1.2.2
-  vite: 8.3.5
+  source-map-js: 1.2.4
+  vite: 8.3.8
